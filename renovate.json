@@ -1,0 +1,11 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>bjschafer/renovate-config"],
+  "packageRules": [
+    {
+      "description": "TypeScript 7 (native compiler) does not expose the programmatic API that astro check relies on; tracked in withastro/roadmap discussion 1321.",
+      "matchPackageNames": ["typescript"],
+      "allowedVersions": "<7.0.0"
+    }
+  ]
+}
